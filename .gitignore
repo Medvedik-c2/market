@@ -1,0 +1,24 @@
+# === Мои данные (локальный лог снимков — не публикуем) ===
+t2_market_log.csv
+*.log
+
+# === Секреты и токены ===
+.token.json
+.env
+.env.*
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# === IDE / OS ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
